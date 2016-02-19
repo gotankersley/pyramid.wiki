@@ -15,3 +15,7 @@ Positions in a quad:
 
 ##Example move
 A1-A2
+
+##Notes:
+- The dash is optional
+- Case is optional
